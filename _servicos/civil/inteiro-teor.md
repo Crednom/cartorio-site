@@ -156,7 +156,7 @@ A disponibilização dessas informações deve observar as regras previstas na l
 
 ---
 
-## 🏳️‍⚧️ 7. E quando houve alteração de prenome ou gênero?
+## 🏳️‍⚧️ 7. E quando houve alteração de prenome e gênero?
 
 As informações relacionadas à alteração de prenome e gênero possuem **caráter reservado**.
 
@@ -168,7 +168,7 @@ Essas informações não devem constar normalmente nas certidões, salvo nas sit
 
 A certidão de óbito possui uma regra específica.
 
-A emissão de **certidão de óbito, em qualquer modalidade**, não depende de requerimento ou autorização judicial.
+A emissão de **certidão de óbito, em qualquer modalidade**, não depende de autorização judicial.
 
 <blockquote class="callout callout--atencao">
   <strong>Importante:</strong>
