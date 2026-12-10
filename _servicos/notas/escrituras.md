@@ -14,8 +14,8 @@ tags:
   - "escritura"
 
 featured: true
-enabled: true
-status: "active"
+enabled: false
+status: "inactive"
 order: 1
 image: ""
 ---
