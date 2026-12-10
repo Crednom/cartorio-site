@@ -16,7 +16,7 @@ tags:
   - "assinatura"
 
 featured: true
-enabled: true
+enabled: false
 status: "active"
 order: 3
 image: ""

@@ -15,7 +15,7 @@ tags:
   - "títulos"
 
 featured: true
-enabled: true
+enabled: false
 status: "active"
 order: 1
 image: ""

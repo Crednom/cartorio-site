@@ -16,7 +16,7 @@ tags:
   - "e-notariado"
 
 featured: true
-enabled: true
+enabled: false
 status: "active"
 order: 5
 image: ""

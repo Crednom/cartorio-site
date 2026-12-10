@@ -13,7 +13,7 @@ tags:
   - "sustação"
 
 featured: true
-enabled: true
+enabled: false
 status: "active"
 order: 4
 image: ""

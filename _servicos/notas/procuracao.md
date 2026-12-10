@@ -15,7 +15,7 @@ tags:
   - "procuração"
 
 featured: true
-enabled: true
+enabled: false
 status: "active"
 order: 2
 image: ""

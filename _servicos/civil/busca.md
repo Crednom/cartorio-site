@@ -64,9 +64,9 @@ Quando a pesquisa precisa abranger um período maior, são considerados os perí
 
 ### Exemplo
 
-Se for necessário pesquisar aproximadamente **40 anos** e cada período de 5 anos custar R$ 12,00:
+Se for necessário pesquisar aproximadamente **10 anos** e cada período de 5 anos custar R$ 12,00:
 
-**8 períodos × R$ 12,00 = R$ 96,00.**
+**2 períodos × R$ 12,00 = R$ 24.**
 
 > **O valor utilizado acima é apenas um exemplo** A cobrança deve seguir a tabela de emolumentos vigente.
 
@@ -78,16 +78,16 @@ Se o registro for localizado, a pessoa poderá solicitar a emissão da certidão
 
 <blockquote class="callout callout--atencao">
   <strong>Importante:</strong>
-  Se a busca resultar no <mark>fornecimento da certidão</mark>, <mark>não são cobrados valores de busca separadamente</mark>.
+  Se a busca resultar no <mark>fornecimento da certidão</mark>, <mark>não são cobrados valores de busca separadamente no período que o registro for encontrado</mark>.
 </blockquote>
 
 ### Exemplo
 
-Uma pessoa solicita uma busca de 40 anos e o valor calculado para a pesquisa é de R$ 96,00.
+Uma pessoa solicita uma busca de 10 anos e o valor calculado para a pesquisa é de R$ 24,00.
 
-O cartório encontra o registro e a pessoa deseja a certidão.
+O cartório encontra o registro no segundo bloco de 5 anos e a pessoa deseja a certidão.
 
-Nesse caso, <mark> a busca não é cobrada separadamente </mark>. A cobrança deverá observar o valor da certidão conforme a tabela vigente.
+Nesse caso, <mark> a busca do SEGUNDO bloco de 5 anos não é cobrada separadamente, mas a busca do primeiro bloco de 5 anos VAI SER COBRADA! </mark> A cobrança deverá observar o valor da certidão conforme a tabela vigente.
 
 ---
 
@@ -99,7 +99,7 @@ Isso ocorre porque o serviço de pesquisa foi realizado, mesmo que o registro n�
 
 ### Exemplo
 
-A pessoa solicita uma busca de 40 anos, no valor de R$ 96,00.
+A pessoa solicita uma busca de 10 anos, no valor de R$ 24,00.
 
 O cartório realiza a pesquisa, mas não encontra o registro.
 
@@ -130,21 +130,18 @@ Sim. A pessoa pode informar que deseja:
 
 > “Procurar o registro e, se ele for encontrado, emitir a certidão.”
 
-Se o registro for localizado e a certidão for fornecida, <mark> não são cobrados valores de busca separadamente</mark>.
+Se o registro for localizado e a certidão for fornecida, <mark> não são cobrados valores de busca do bloco de 5 anos que for encontrado</mark>.
 
 ---
 
 ## 💰 7. E se eu paguei vários períodos de busca?
 
-Quando a pesquisa abrange muitos anos, o valor da busca pode ser superior ao valor da certidão.
 
 ### Exemplo
 
-**Busca de 40 anos:** R$ 96,00
+Se você pagou por uma busca de 3 blocos de 5 anos, ou seja 15 anos no total.
 
-**Certidão:** R$ 77,87
-
-Se o registro for encontrado e a certidão for fornecida, <mark> a busca não deve ser cobrada separadamente </mark>.
+Se o registro for encontrado e a certidão for fornecida, <mark> o valor devolvido será somente o valor referente ao bloco de 5 anos em que o registro for encontrado. </mark>.
 
 <blockquote class="callout callout--atencao">
   <strong>Importante:</strong>
@@ -165,13 +162,10 @@ Se o registro for encontrado e a certidão for fornecida, <mark> a busca não de
 
 **5.** Se o registro for encontrado, o interessado poderá solicitar a certidão.
 
-**6.** Se a busca resultar no fornecimento da certidão, <mark> não são cobrados valores de busca separadamente </mark>.
+**6.** Se a busca resultar no fornecimento da certidão, <mark> não são cobrados valores de busca em relação ao bloco de 5 anos em que o registro for encontrado. </mark>.
 
 **7.** Se o registro não for encontrado, <mark> o valor da busca realizada permanece devido </mark>.
 
-<blockquote class="callout callout--atencao">
-  <strong>Em resumo:</strong>
-  A busca é paga pelo <mark>serviço de pesquisa realizado</mark>. Se o registro for encontrado e a certidão for fornecida, <mark>a busca não é cobrada separadamente</mark>. Se o registro não for encontrado, <mark>o valor da busca permanece devido</mark>.
-</blockquote>
+
 
 ---
