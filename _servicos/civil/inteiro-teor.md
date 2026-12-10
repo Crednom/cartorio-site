@@ -233,7 +233,7 @@ De forma geral:
 - Não em todos os casos. A necessidade depende da situação e das informações existentes no registro.
 
 ### Certidão de óbito precisa de autorização judicial?
-- Não. A emissão de certidão de óbito, em qualquer modalidade, não depende de requerimento ou autorização judicial.
+- Não. A emissão de certidão de óbito, em qualquer modalidade, não depende de autorização judicial.
 
 ---
 
